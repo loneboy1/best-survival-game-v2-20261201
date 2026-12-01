@@ -1,0 +1,68 @@
+// WHITEOUT tuning: one place for every number the game balances on.
+export const CFG = {
+  worldW: 2800,
+  worldH: 2000,
+  viewW: 1280,
+  viewH: 800,
+  // A full day is 150 s: 95 s of daylight, 55 s of night. Rescue at dawn of day 5.
+  dayLength: 95,
+  nightLength: 55,
+  rescueDay: 5,
+  playerRadius: 16,
+  walkSpeed: 205,
+  sprintSpeed: 305,
+  sprintHungerPerSec: 1.1,
+  // Needs: warmth falls in the cold, faster at night and in a blizzard; hunger always falls.
+  warmthDrainDay: 0.85,
+  warmthDrainNight: 1.5,
+  warmthDrainBlizzard: 3.2,
+  warmthNearFire: 26,
+  warmthShelter: 34,
+  warmthTorch: 8,
+  hungerDrain: 0.42,
+  starveHealthDrain: 2.2,
+  freezeHealthDrain: 3.0,
+  fireHealPerSec: 2.4,
+  // Gathering.
+  chopHitsTree: 3,
+  chopHitsRock: 3,
+  gatherRange: 74,
+  axeDamage: 14,
+  handDamage: 6,
+  axeChopBonus: 1, // axe: one fewer hit per node
+  fishTime: 3.0,
+  fishHoleCooldown: 9,
+  berryRegrow: 45,
+  // Wolves.
+  wolfHp: 30,
+  wolfSpeed: 178,
+  wolfDamage: 9,
+  wolfAttackCooldown: 1.1,
+  wolfFireRadius: 190,
+  wallHp: 46,
+  wallChewPerSec: 5,
+  // Crafting. Costs are in the resource the name says.
+  recipes: [
+    { key: '1', id: 'axe', name: 'Stone Axe', cost: { wood: 3, stone: 2 }, desc: 'Chop + fight. One hit less per tree, double damage.' },
+    { key: '2', id: 'torch', name: 'Torch', cost: { wood: 2, berries: 1 }, desc: 'Carry light and a little warmth for 60 s.' },
+    { key: '3', id: 'fire', name: 'Campfire', cost: { wood: 5, stone: 3 }, desc: 'Click the ground to place. Heals, warms, wolves fear it.' },
+    { key: '4', id: 'wall', name: 'Snow Wall', cost: { wood: 4 }, desc: 'Click the ground to raise. Blocks wolves; they chew through.' },
+    { key: '5', id: 'stew', name: 'Fish Stew', cost: { fish: 1, berries: 2 }, desc: 'Cooked at a campfire. +45 food, +25 warmth.' },
+  ],
+  foodBerries: 12,
+  foodFish: 20,
+  foodMeat: 30,
+  foodStew: 45,
+  stewWarmth: 25,
+  torchSeconds: 60,
+  // Blizzard: warning, then the white-out.
+  blizzardWarnSeconds: 5,
+  blizzardMinSeconds: 14,
+  blizzardMaxSeconds: 22,
+  blizzardChancePerSec: 0.012,
+  // Scoring.
+  scorePerDay: 1000,
+  scorePerGather: 5,
+  scorePerWolf: 60,
+  scorePerHare: 25,
+};
